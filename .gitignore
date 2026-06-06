@@ -1,0 +1,20 @@
+# Dataset (too large for GitHub)
+License-Plate-Recognition-13/
+data/
+
+# Training output folders
+runs/
+
+# Video files (too large)
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Keep best.pt (the trained model) but ignore other checkpoints
+last.pt
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
